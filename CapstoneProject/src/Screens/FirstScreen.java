@@ -4,6 +4,7 @@ import java.awt.Point;
 import java.awt.Rectangle;
 import Instructions.*;
 
+// 
 public class FirstScreen extends Screen {
 
 	private MainMenu surface;
@@ -17,7 +18,8 @@ public class FirstScreen extends Screen {
 		button = new Rectangle(800/2-100,600/2-50,200,100);
 	}
 
-
+	// add one extra button for the Instructions screen
+	// connect the frame size to that in Main and the first button should lead to the World class
 	public void draw() {
 		
 		surface.background(0);
