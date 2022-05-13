@@ -9,17 +9,18 @@ import java.util.List;
 import Instructions.*;
 
 // "Start" option
-public class Instructions extends Screen {
+public class Instructions implements Screen {
 	
 	private MainMenu surface;
-	
 	private Rectangle screenRect;
-
+	private final int DRAWING_WIDTH, DRAWING_HEIGHT;
+	
 //	private Mario mario;
 //	private List<Sprite> obstacles;
 
-	public Instructions(MainMenu surface) {
-		super(800,600);
+	public Instructions(MainMenu surface, int width, int height) {
+		this.DRAWING_WIDTH = width;
+		this.DRAWING_HEIGHT = height;
 		this.surface = surface;
 		screenRect = new Rectangle(0,0,DRAWING_WIDTH,DRAWING_HEIGHT);
 //		obstacles = new ArrayList<Sprite>();
@@ -46,10 +47,23 @@ public class Instructions extends Screen {
 		// drawing stuff
 		
 		surface.background(255,0,0);
-
-		System.out.println("You are on the gameplay Screen");
+		surface.text("TEXT TEXT TEXT TEXT TEXT ", DRAWING_WIDTH, DRAWING_HEIGHT);
+		System.out.println("You are on the instructions Screen");
 
 	}
+	
+	public void mousePressed() {}
+	
+	public void mouseMoved() {}
+	
+	public void mouseDragged() {}
+	
+	public void mouseReleased() {}
+	
+	public void keyPressed() {}
+
+	public void keyReleased() {}
+	
 
 	
 }
