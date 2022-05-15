@@ -21,10 +21,8 @@ public class WeaponChoiceScreen implements Screen {
 	private MainMenu surface;
 	private int weaponChoice;
 	
-	private Rectangle screenRect;
 	private Rectangle gameStarter;
 	private Rectangle backButton;
-//	Shotgun, Sniper, Submachine, Weapon
 	private Rectangle shotgun;
 	private Rectangle sniper;
 	private Rectangle submachine;
@@ -34,9 +32,10 @@ public class WeaponChoiceScreen implements Screen {
 	private final int DRAWING_WIDTH, DRAWING_HEIGHT;
 	private final float BUTTON_WIDTH = 0.1f;
 	private final float BUTTON_HEIGHT = 0.1f;
-	
 	private final float W_BUTTON_WIDTH = 1.5f*BUTTON_WIDTH;
 	private final float W_BUTTON_HEIGHT = 4.5f*BUTTON_HEIGHT;
+	
+	
 	
 	public WeaponChoiceScreen(MainMenu surface, int width, int height) {
 		this.DRAWING_WIDTH = width;
@@ -44,7 +43,6 @@ public class WeaponChoiceScreen implements Screen {
 		this.surface = surface;
 		weaponChoice = 0;
 		shade = 0;
-		screenRect = new Rectangle(0,0,DRAWING_WIDTH,DRAWING_HEIGHT);
 		gameStarter = new Rectangle((int)(DRAWING_WIDTH*(1-BUTTON_WIDTH*4)/2), (int)(DRAWING_HEIGHT*(1-1.5*BUTTON_HEIGHT)), (int)(width*BUTTON_WIDTH*4), (int)(height*BUTTON_HEIGHT));
 		backButton = new Rectangle((int)(DRAWING_WIDTH*0.015), (int)(DRAWING_HEIGHT*0.03), (int)(width*BUTTON_WIDTH), (int)(height*BUTTON_HEIGHT/2));
 		shotgun = new Rectangle((int)(2*DRAWING_WIDTH/15), (int)(DRAWING_HEIGHT*(1-4*BUTTON_HEIGHT)/2), (int)(width*W_BUTTON_WIDTH), (int)(height*W_BUTTON_HEIGHT));
@@ -68,7 +66,7 @@ public class WeaponChoiceScreen implements Screen {
 	// sequence and after the last line is read, the first 
 	// line is executed again.
 	public void draw() {
-		surface.background(0,255,255);
+		surface.background(0,200,200);
 
 		// draw buttons
 		surface.rect(backButton.x, backButton.y, backButton.width, backButton.height, 10, 10, 10, 10);
