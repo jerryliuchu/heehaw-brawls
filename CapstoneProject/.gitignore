@@ -1,1 +1,4 @@
 /bin/
+
+# Firebase service-account keys are secrets: never commit them
+key.json
